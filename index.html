@@ -270,7 +270,7 @@
         <div class="section-head">
           <h2 id="gejala-title" class="section-title">Mobilmu gejalanya apa?</h2>
           <p class="section-lead">
-            Pilih gejala yang paling mirip untuk melihat bagian yang biasanya dicek lebih dulu. Ini bukan diagnosis pasti sebelum mobil diperiksa langsung.
+            Ketuk gejala yang paling mirip dengan mobilmu. Setelah itu tinggal isi nama, lalu kirim ke WA bengkel.
           </p>
         </div>
 
@@ -290,6 +290,9 @@
             </button>
             <button type="button" class="symptom-btn" data-symptom="sekring-putus" aria-pressed="false" aria-controls="symptom-result">
               <span class="symptom-btn-text">Sekring putus terus</span>
+            </button>
+            <button type="button" class="symptom-btn" data-symptom="lainnya" aria-pressed="false" aria-controls="symptom-result">
+              <span class="symptom-btn-text">Lainnya, saya tidak tahu</span>
             </button>
           </div>
 
@@ -315,15 +318,8 @@
             </div>
 
             <div class="symptom-actions">
-              <a
-                id="res-wa-link"
-                class="btn btn-wa"
-                href="https://wa.me/6281213919517?text=Halo%20Bengkel%20Jaya%20Motor%2C%20mobil%20saya%20mengalami%20gejala%3A%20Starter%20cuma%20bunyi%20cetek.%20Mohon%20info%20pengecekan%20dan%20jadwal."
-                target="_blank"
-                rel="noopener noreferrer"
-              >Kirim keluhan via WA</a>
-              <a href="#pesan" id="res-fill-form" class="btn btn-outline-dark">
-                Isi form, kirim ke WA
+              <a href="#pesan" id="res-fill-form" class="btn btn-wa">
+                Lanjut, isi nama dan kirim ke WA
               </a>
             </div>
           </div>
@@ -406,7 +402,7 @@
           <li class="wo-step">
             <span class="wo-marker" aria-hidden="true"></span>
             <h3>Ceritakan gejala via WA</h3>
-            <p>Kirim merek/tipe mobil dan keluhan singkat lewat WhatsApp atau form SPK di bawah.</p>
+            <p>Ketuk gejala mobilmu di atas, isi nama, lalu kirim. Atau langsung chat WA dari tombol hijau di bawah layar.</p>
           </li>
           <li class="wo-step">
             <span class="wo-marker" aria-hidden="true"></span>
@@ -588,15 +584,15 @@
     <section id="pesan" class="section section-paper" aria-labelledby="pesan-title">
       <div class="container">
         <div class="section-head">
-          <h2 id="pesan-title" class="section-title">Form pesan layanan</h2>
+          <h2 id="pesan-title" class="section-title">Pesan servis lewat WA</h2>
           <p class="section-lead">
-            Isi ringkas seperti surat perintah kerja. Saat dikirim, pesan otomatis dirangkai dan dibuka di WhatsApp bengkel.
+            Cukup isi nama. Kolom lain boleh dikosongkan. Setelah tombol hijau diketuk, pesanmu terbuka di WhatsApp bengkel, tinggal tekan kirim di sana.
           </p>
         </div>
 
         <div class="spk-sheet">
           <div class="spk-header">
-            <span class="spk-title">SURAT PERINTAH KERJA (DRAFT WA)</span>
+            <span class="spk-title">PESAN UNTUK BENGKEL</span>
             <span class="spk-loc">Jati Padang, Jakarta Selatan</span>
           </div>
 
@@ -616,13 +612,12 @@
               </div>
 
               <div class="field">
-                <label for="f-mobil">Model mobil dan tahun <span class="req" aria-hidden="true">*</span></label>
+                <label for="f-mobil">Mobil apa? <span class="optional">(boleh kosong)</span></label>
                 <input
                   id="f-mobil"
                   name="mobil"
                   type="text"
                   placeholder="contoh: Avanza 2015"
-                  required
                 >
                 <p id="err-mobil" class="field-error" role="alert" hidden></p>
               </div>
@@ -657,19 +652,18 @@
             </div>
 
             <div class="field">
-              <label for="f-keluhan">Keluhan detail <span class="req" aria-hidden="true">*</span></label>
+              <label for="f-keluhan">Cerita keluhannya <span class="optional">(boleh kosong)</span></label>
               <textarea
                 id="f-keluhan"
                 name="keluhan"
                 rows="4"
-                placeholder="Jelaskan gejala mobil singkat, misalnya: pagi hari starter cuma bunyi cetek dan lampu dashboard redup"
-                required
+                placeholder="Contoh: pagi hari starter cuma bunyi cetek dan lampu dashboard redup"
               ></textarea>
               <p id="err-keluhan" class="field-error" role="alert" hidden></p>
             </div>
 
             <fieldset class="field-group">
-              <legend>Rencana datang</legend>
+              <legend>Rencana datang <span class="optional">(boleh kosong)</span></legend>
               <div class="form-row-2">
                 <div class="field">
                   <label for="f-hari">Hari</label>
@@ -701,8 +695,8 @@
             </fieldset>
 
             <div class="spk-footer">
-              <p class="spk-hint">Kolom bertanda bintang (*) wajib diisi. Data hanya dipakai untuk menyusun pesan WhatsApp di perangkatmu.</p>
-              <button type="submit" class="btn btn-wa btn-submit">Kirim keluhan via WA</button>
+              <p class="spk-hint">Yang wajib hanya nama. Sisanya boleh kosong, nanti bisa dilanjutkan lewat chat.</p>
+              <button type="submit" class="btn btn-wa btn-submit">Kirim ke WA bengkel</button>
             </div>
           </form>
 

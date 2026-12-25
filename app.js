@@ -38,6 +38,13 @@
       service: "Cek kelistrikan dan aki",
       note: "Jangan mengganti sekring dengan ukuran ampere lebih besar karena berisiko merusak kabel. Foto posisi sekring yang sering putus bila ada.",
       prefill: "Sekring sering putus lagi tidak lama setelah diganti."
+    },
+    "lainnya": {
+      title: "Lainnya, saya tidak tahu",
+      area: "Tidak apa-apa. Ceritakan saja yang terasa aneh di mobil, misalnya bunyi, bau, atau lampu yang menyala di panel. Bengkel yang akan mengecek sumbernya.",
+      service: "Lainnya / belum yakin",
+      note: "Kalau ada lampu peringatan menyala di panel, foto saja lalu kirim lewat WA setelah pesan ini.",
+      prefill: ""
     }
   };
 
@@ -55,7 +62,6 @@
   var resArea = document.getElementById("res-area");
   var resService = document.getElementById("res-service");
   var resNote = document.getElementById("res-note");
-  var resWaLink = document.getElementById("res-wa-link");
   var resFillForm = document.getElementById("res-fill-form");
   var activeSymptomKey = "starter-cetek";
   var lastPrefill = "";
@@ -113,14 +119,6 @@
     if (resNote) {
       resNote.textContent = data.note;
     }
-    if (resWaLink) {
-      var msg =
-        "Halo Bengkel Jaya Motor, mobil saya mengalami gejala: " +
-        data.title +
-        ". Mohon info pengecekan dan jadwal.";
-      resWaLink.setAttribute("href", buildWaUrl(msg));
-    }
-
     syncFormWithSymptom(data);
   }
 
@@ -279,26 +277,16 @@
 
       var firstInvalid = null;
 
+      /* Sat set: only the name is required. Everything else can be
+         continued in the WhatsApp chat itself. */
       if (!nama) {
-        showFieldError(fieldNama, errNama, "Nama wajib diisi.");
+        showFieldError(fieldNama, errNama, "Isi nama dulu ya, supaya bengkel tahu siapa yang chat.");
         firstInvalid = firstInvalid || fieldNama;
       } else {
         clearFieldError(fieldNama, errNama);
       }
-
-      if (!mobil) {
-        showFieldError(fieldMobil, errMobil, "Mobil dan tipe wajib diisi, contoh: Avanza 2015.");
-        firstInvalid = firstInvalid || fieldMobil;
-      } else {
-        clearFieldError(fieldMobil, errMobil);
-      }
-
-      if (!keluhan) {
-        showFieldError(fieldKeluhan, errKeluhan, "Keluhan singkat wajib diisi agar teknisi mudah memahami.");
-        firstInvalid = firstInvalid || fieldKeluhan;
-      } else {
-        clearFieldError(fieldKeluhan, errKeluhan);
-      }
+      clearFieldError(fieldMobil, errMobil);
+      clearFieldError(fieldKeluhan, errKeluhan);
 
       if (firstInvalid) {
         if (feedbackBox) {
@@ -308,14 +296,20 @@
         return;
       }
 
-      var message =
-        "Halo Bengkel Jaya Motor, saya " + nama + ".\n" +
-        "Mobil: " + mobil + "\n" +
-        "Gejala: " + (gejala || "belum dipilih") + "\n" +
-        "Layanan terkait: " + layanan + "\n" +
-        "Keluhan detail: " + keluhan + "\n" +
-        "Rencana datang: " + hari + " " + jam + "\n" +
-        "Mohon info estimasi dan ketersediaan. Terima kasih.";
+      var lines = ["Halo Bengkel Jaya Motor, saya " + nama + "."];
+      if (mobil) {
+        lines.push("Mobil: " + mobil);
+      }
+      lines.push("Gejala: " + (gejala || "belum dipilih"));
+      if (layanan && layanan.indexOf("belum yakin") === -1) {
+        lines.push("Layanan terkait: " + layanan);
+      }
+      if (keluhan) {
+        lines.push("Keluhan: " + keluhan);
+      }
+      lines.push("Rencana datang: " + hari + " " + jam);
+      lines.push("Mohon info estimasi dan ketersediaan. Terima kasih.");
+      var message = lines.join("\n");
 
       var waUrl = buildWaUrl(message);
 
