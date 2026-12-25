@@ -58,6 +58,32 @@
   var resWaLink = document.getElementById("res-wa-link");
   var resFillForm = document.getElementById("res-fill-form");
   var activeSymptomKey = "starter-cetek";
+  var lastPrefill = "";
+
+  /* One flow: symptom picker writes straight into the SPK form below. */
+  function syncFormWithSymptom(data) {
+    var gejalaInput = document.getElementById("f-gejala");
+    var layananSelect = document.getElementById("f-layanan");
+    var keluhanInput = document.getElementById("f-keluhan");
+    var attachedText = document.getElementById("gejala-attached-text");
+
+    if (gejalaInput) {
+      gejalaInput.value = data.title;
+      gejalaInput.classList.add("field-synced");
+    }
+    if (attachedText) {
+      attachedText.textContent = data.title;
+    }
+    if (layananSelect) {
+      layananSelect.value = data.service;
+      layananSelect.classList.add("field-synced");
+    }
+    if (keluhanInput && (keluhanInput.value.trim() === "" || keluhanInput.value === lastPrefill)) {
+      keluhanInput.value = data.prefill;
+      lastPrefill = data.prefill;
+      clearFieldError(keluhanInput, document.getElementById("err-keluhan"));
+    }
+  }
 
   function selectSymptom(key, focusButton) {
     var data = SYMPTOMS[key];
@@ -94,6 +120,8 @@
         ". Mohon info pengecekan dan jadwal.";
       resWaLink.setAttribute("href", buildWaUrl(msg));
     }
+
+    syncFormWithSymptom(data);
   }
 
   symptomButtons.forEach(function (btn, index) {
@@ -121,20 +149,17 @@
     });
   });
 
+  selectSymptom(activeSymptomKey, false);
+
   if (resFillForm) {
-    resFillForm.addEventListener("click", function () {
+    resFillForm.addEventListener("click", function (event) {
+      event.preventDefault();
       var data = SYMPTOMS[activeSymptomKey];
-      var layananSelect = document.getElementById("f-layanan");
-      var keluhanInput = document.getElementById("f-keluhan");
       var namaInput = document.getElementById("f-nama");
       var pesanSection = document.getElementById("pesan");
 
-      if (data && layananSelect) {
-        layananSelect.value = data.service;
-      }
-      if (data && keluhanInput) {
-        keluhanInput.value = data.prefill;
-        clearFieldError(keluhanInput, document.getElementById("err-keluhan"));
+      if (data) {
+        syncFormWithSymptom(data);
       }
       if (pesanSection) {
         pesanSection.scrollIntoView({
@@ -143,7 +168,9 @@
         });
       }
       if (namaInput) {
-        namaInput.focus({ preventScroll: true });
+        window.setTimeout(function () {
+          namaInput.focus({ preventScroll: true });
+        }, prefersReducedMotion() ? 0 : 450);
       }
     });
   }
@@ -152,6 +179,7 @@
   var form = document.getElementById("spk-form");
   var fieldNama = document.getElementById("f-nama");
   var fieldMobil = document.getElementById("f-mobil");
+  var fieldGejala = document.getElementById("f-gejala");
   var fieldLayanan = document.getElementById("f-layanan");
   var fieldKeluhan = document.getElementById("f-keluhan");
   var fieldHari = document.getElementById("f-hari");
@@ -214,6 +242,21 @@
     });
   }
 
+  if (fieldGejala) {
+    fieldGejala.addEventListener("input", function () {
+      var attachedText = document.getElementById("gejala-attached-text");
+      if (attachedText) {
+        attachedText.textContent = fieldGejala.value.trim() || "belum diisi";
+      }
+    });
+  }
+
+  if (fieldLayanan) {
+    fieldLayanan.addEventListener("change", function () {
+      fieldLayanan.classList.remove("field-synced");
+    });
+  }
+
   if (fieldKeluhan) {
     fieldKeluhan.addEventListener("input", function () {
       if (fieldKeluhan.value.trim().length > 0) {
@@ -228,6 +271,7 @@
 
       var nama = fieldNama ? fieldNama.value.trim() : "";
       var mobil = fieldMobil ? fieldMobil.value.trim() : "";
+      var gejala = fieldGejala ? fieldGejala.value.trim() : "";
       var layanan = fieldLayanan ? fieldLayanan.value : "";
       var keluhan = fieldKeluhan ? fieldKeluhan.value.trim() : "";
       var hari = fieldHari ? fieldHari.value : "";
@@ -265,19 +309,13 @@
       }
 
       var message =
-        "Halo Bengkel Jaya Motor, saya " +
-        nama +
-        ". Mobil: " +
-        mobil +
-        ". Layanan: " +
-        layanan +
-        ". Keluhan: " +
-        keluhan +
-        ". Rencana datang: " +
-        hari +
-        " " +
-        jam +
-        ". Mohon info estimasi dan ketersediaan. Terima kasih.";
+        "Halo Bengkel Jaya Motor, saya " + nama + ".\n" +
+        "Mobil: " + mobil + "\n" +
+        "Gejala: " + (gejala || "belum dipilih") + "\n" +
+        "Layanan terkait: " + layanan + "\n" +
+        "Keluhan detail: " + keluhan + "\n" +
+        "Rencana datang: " + hari + " " + jam + "\n" +
+        "Mohon info estimasi dan ketersediaan. Terima kasih.";
 
       var waUrl = buildWaUrl(message);
 

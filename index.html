@@ -26,6 +26,7 @@
       <nav class="site-nav" aria-label="Navigasi utama">
         <a href="#gejala">Gejala</a>
         <a href="#layanan">Layanan</a>
+        <a href="#ulasan">Ulasan</a>
         <a href="#lokasi">Lokasi</a>
         <a href="#pesan" class="nav-cta">Pesan layanan</a>
       </nav>
@@ -321,9 +322,9 @@
                 target="_blank"
                 rel="noopener noreferrer"
               >Kirim keluhan via WA</a>
-              <button type="button" id="res-fill-form" class="btn btn-outline-dark">
-                Cek gejala mobil di form
-              </button>
+              <a href="#pesan" id="res-fill-form" class="btn btn-outline-dark">
+                Isi form, kirim ke WA
+              </a>
             </div>
           </div>
         </div>
@@ -456,7 +457,56 @@
       </div>
     </section>
 
-    <!-- 7. Lokasi dan Jam -->
+    <!-- 7. Disebut di / ulasan -->
+    <section id="ulasan" class="section section-paper" aria-labelledby="ulasan-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="ulasan-title" class="section-title">Kata orang, disebut di</h2>
+          <p class="section-lead">
+            Kami tidak menulis testimoni sendiri di halaman ini. Berikut catatan dari media yang pernah membahas bengkel ini, lengkap dengan sumbernya. Ulasan pelanggan yang sebenarnya bisa dibaca langsung di Google Maps.
+          </p>
+        </div>
+
+        <div class="mention-board">
+          <article class="mention-row">
+            <p class="mention-source">Moladin</p>
+            <div class="mention-body">
+              <h3>Urutan pertama daftar bengkel kelistrikan Jakarta</h3>
+              <p>Moladin menempatkan Bengkel Jaya Motor Kelistrikan di urutan pertama daftar bengkel kelistrikan mobil Jakarta. Disebut menangani perbaikan sistem starter, dinamo ampere, dan kelistrikan power window sejak awal 2000-an, dan dikenal di kalangan pengguna Toyota Avanza, Honda Jazz, dan Nissan Grand Livina.</p>
+              <a class="mention-link" href="https://moladin.com/news/bengkel-kelistrikan-mobil-terdekat/" target="_blank" rel="noopener noreferrer">Baca di Moladin</a>
+            </div>
+          </article>
+
+          <article class="mention-row">
+            <p class="mention-source">CarsGallery</p>
+            <div class="mention-body">
+              <h3>Cerita pelanggan yang ditulis CarsGallery</h3>
+              <p>CarsGallery menulis cerita Rizki Maulana, pemilik Honda New City yang di bengkel lain disarankan mengganti wiring harness dan modul MICU, lalu masalah kelistrikannya beres ditangani di bengkel ini. Ini cerita yang ditulis CarsGallery, bukan kutipan testimoni yang kami verifikasi sendiri.</p>
+              <a class="mention-link" href="https://carsgallery.co.id/blog/bengkel-mobil-jakarta-selatan/" target="_blank" rel="noopener noreferrer">Baca cerita di CarsGallery</a>
+            </div>
+          </article>
+
+          <article class="mention-row">
+            <p class="mention-source">Lifepal</p>
+            <div class="mention-body">
+              <h3>Masuk daftar bengkel spesialis kelistrikan</h3>
+              <p>Lifepal memasukkan bengkel ini dalam daftar rekomendasi bengkel spesialis kelistrikan mobil, lengkap dengan alamat di Komplek Jati Padang Baru dan nomor telepon yang sama dengan yang tertera di halaman ini.</p>
+              <a class="mention-link" href="https://lifepal.co.id/media/tips-kendaraan-asuransi/bengkel-spesialis-kelistrikan-mobil/" target="_blank" rel="noopener noreferrer">Baca di Lifepal</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="review-cta">
+          <div>
+            <h3 class="review-cta-title">Mau lihat review pelanggan aslinya?</h3>
+            <p>Rating dan ulasan pelanggan ada di profil Google Maps bengkel ini. Baca langsung dari sumbernya sebelum datang.</p>
+          </div>
+          <a class="btn btn-dark" href="https://maps.app.goo.gl/gQC5ik4JfnYUq2Y97" target="_blank" rel="noopener noreferrer">Baca ulasan di Google Maps</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Lokasi dan Jam -->
     <section id="lokasi" class="section section-concrete" aria-labelledby="lokasi-title">
       <div class="container location-grid">
         <div class="location-info">
@@ -566,7 +616,7 @@
               </div>
 
               <div class="field">
-                <label for="f-mobil">Mobil dan tipe <span class="req" aria-hidden="true">*</span></label>
+                <label for="f-mobil">Model mobil dan tahun <span class="req" aria-hidden="true">*</span></label>
                 <input
                   id="f-mobil"
                   name="mobil"
@@ -578,19 +628,36 @@
               </div>
             </div>
 
-            <div class="field">
-              <label for="f-layanan">Layanan</label>
-              <select id="f-layanan" name="layanan">
-                <option value="Perbaikan sistem starter">Perbaikan sistem starter</option>
-                <option value="Dinamo ampere / alternator">Dinamo ampere / alternator</option>
-                <option value="Kelistrikan power window">Kelistrikan power window</option>
-                <option value="Cek kelistrikan dan aki">Cek kelistrikan dan aki</option>
-                <option value="Lainnya / belum yakin">Lainnya / belum yakin</option>
-              </select>
+            <p id="gejala-attached" class="gejala-attached" role="status">
+              Gejala dari pilihan di atas sudah terpasang di form ini: <strong id="gejala-attached-text">Starter cuma bunyi cetek</strong>. Kamu masih bisa mengubahnya di kolom gejala.
+            </p>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="f-gejala">Gejala</label>
+                <input
+                  id="f-gejala"
+                  name="gejala"
+                  type="text"
+                  value="Starter cuma bunyi cetek"
+                  placeholder="Gejala yang dirasakan mobil"
+                >
+              </div>
+
+              <div class="field">
+                <label for="f-layanan">Layanan terkait</label>
+                <select id="f-layanan" name="layanan">
+                  <option value="Perbaikan sistem starter">Perbaikan sistem starter</option>
+                  <option value="Dinamo ampere / alternator">Dinamo ampere / alternator</option>
+                  <option value="Kelistrikan power window">Kelistrikan power window</option>
+                  <option value="Cek kelistrikan dan aki">Cek kelistrikan dan aki</option>
+                  <option value="Lainnya / belum yakin">Lainnya / belum yakin</option>
+                </select>
+              </div>
             </div>
 
             <div class="field">
-              <label for="f-keluhan">Keluhan <span class="req" aria-hidden="true">*</span></label>
+              <label for="f-keluhan">Keluhan detail <span class="req" aria-hidden="true">*</span></label>
               <textarea
                 id="f-keluhan"
                 name="keluhan"
