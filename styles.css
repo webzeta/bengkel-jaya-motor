@@ -1561,3 +1561,69 @@ textarea {
     transition: none;
   }
 }
+
+/* Chip saran keluhan + kotak saran sebelum ke bengkel */
+.chip-hint {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-muted);
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.chip {
+  min-height: 48px;
+  padding: 10px 16px;
+  background-color: var(--paper);
+  color: var(--asphalt);
+  border: 2px solid var(--asphalt);
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.chip:hover {
+  background-color: var(--concrete);
+}
+
+.chip-active {
+  background-color: var(--yellow);
+}
+
+.saran-box {
+  padding: 16px 18px;
+  background-color: var(--paper);
+  border: 2px solid var(--asphalt);
+  border-left: 8px solid var(--yellow);
+}
+
+.saran-title {
+  margin: 0 0 8px;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--asphalt);
+}
+
+.saran-list {
+  margin: 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 4px;
+  font-size: 15px;
+}
+
+.saran-disclaimer {
+  margin: 10px 0 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink-muted);
+}

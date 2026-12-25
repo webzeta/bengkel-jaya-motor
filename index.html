@@ -24,11 +24,10 @@
         </span>
       </a>
       <nav class="site-nav" aria-label="Navigasi utama">
-        <a href="#gejala">Gejala</a>
         <a href="#layanan">Layanan</a>
         <a href="#ulasan">Ulasan</a>
         <a href="#lokasi">Lokasi</a>
-        <a href="#pesan" class="nav-cta">Pesan layanan</a>
+        <a href="#pesan" class="nav-cta">Ceritakan keluhanmu</a>
       </nav>
     </div>
   </header>
@@ -44,6 +43,18 @@
             <p class="signboard-desc">
               Bengkel khusus kelistrikan mobil di Jati Padang, Pasar Minggu, Jakarta Selatan. Chat WA saja, ceritakan keluhannya, nanti dibantu cek. Tidak perlu paham istilah teknis.
             </p>
+          <div class="hero-actions">
+            <a
+              class="btn btn-wa"
+              href="https://wa.me/6281213919517?text=Halo%20Bengkel%20Jaya%20Motor%2C%20saya%20mau%20tanya%20kelistrikan%20mobil.%0AMobil%3A%0AKeluhan%3A%0ARencana%20datang%3A"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Chat WA langsung</a>
+            <a
+              class="btn btn-maps"
+              href="#pesan"
+            >Ceritakan keluhanmu</a>
+          </div>
             <dl class="signboard-meta">
               <div>
                 <dt>Alamat</dt>
@@ -64,18 +75,6 @@
             </dl>
           </div>
 
-          <div class="hero-actions">
-            <a
-              class="btn btn-wa"
-              href="https://wa.me/6281213919517?text=Halo%20Bengkel%20Jaya%20Motor%2C%20saya%20mau%20tanya%20kelistrikan%20mobil.%0AMobil%3A%0AKeluhan%3A%0ARencana%20datang%3A"
-              target="_blank"
-              rel="noopener noreferrer"
-            >Chat WA, langsung tanya</a>
-            <a
-              class="btn btn-maps"
-              href="#gejala"
-            >Pilih keluhan mobilmu</a>
-          </div>
         </div>
 
         <figure class="diagram-panel">
@@ -266,74 +265,7 @@
       </div>
     </section>
 
-    <!-- 2. Interactive Symptom Checker -->
-    <section id="gejala" class="section section-paper" aria-labelledby="gejala-title">
-      <div class="container">
-        <div class="section-head">
-          <h2 id="gejala-title" class="section-title">Mobilmu gejalanya apa?</h2>
-          <p class="section-lead">
-            Ketuk keluhan yang paling mirip, lalu ketuk tombol hijau. WhatsApp terbuka dengan keluhanmu sudah tertulis, tinggal kirim.
-          </p>
-        </div>
-
-        <div class="symptom-layout">
-          <div class="symptom-list" role="group" aria-label="Pilih gejala kelistrikan mobil">
-            <button type="button" class="symptom-btn" data-symptom="starter-cetek" aria-pressed="true" aria-controls="symptom-result">
-              <span class="symptom-btn-text">Starter cuma bunyi cetek</span>
-            </button>
-            <button type="button" class="symptom-btn" data-symptom="aki-tekor" aria-pressed="false" aria-controls="symptom-result">
-              <span class="symptom-btn-text">Aki sering tekor</span>
-            </button>
-            <button type="button" class="symptom-btn" data-symptom="lampu-redup" aria-pressed="false" aria-controls="symptom-result">
-              <span class="symptom-btn-text">Lampu redup saat mesin hidup</span>
-            </button>
-            <button type="button" class="symptom-btn" data-symptom="power-window" aria-pressed="false" aria-controls="symptom-result">
-              <span class="symptom-btn-text">Power window macet</span>
-            </button>
-            <button type="button" class="symptom-btn" data-symptom="sekring-putus" aria-pressed="false" aria-controls="symptom-result">
-              <span class="symptom-btn-text">Sekring putus terus</span>
-            </button>
-            <button type="button" class="symptom-btn" data-symptom="lainnya" aria-pressed="false" aria-controls="symptom-result">
-              <span class="symptom-btn-text">Lainnya, saya tidak tahu</span>
-            </button>
-          </div>
-
-          <div id="symptom-result" class="symptom-sheet" aria-live="polite" aria-atomic="true">
-            <div class="symptom-sheet-head">
-              <span class="sheet-tag">Catatan pengecekan awal</span>
-              <h3 id="res-title" class="symptom-res-title">Starter cuma bunyi cetek</h3>
-            </div>
-
-            <div class="symptom-res-body">
-              <div class="res-block">
-                <p class="res-label">Kemungkinan area masalah</p>
-                <p id="res-area">Biasanya dicek dari tegangan aki saat distarter, kondisi terminal aki, relay atau solenoid starter, lalu arang (brush) di motor starter.</p>
-              </div>
-              <div class="res-block">
-                <p class="res-label">Layanan terkait</p>
-                <p id="res-service" class="res-service-name">Perbaikan sistem starter</p>
-              </div>
-              <div class="res-block">
-                <p class="res-label">Saran sebelum ke bengkel</p>
-                <p id="res-note">Hindari memaksa kunci kontak berkali-kali agar aki tidak cepat drop. Ceritakan apakah lampu dashboard ikut mati saat bunyi cetek.</p>
-              </div>
-            </div>
-
-            <div class="symptom-actions">
-              <a
-                id="res-wa-link"
-                class="btn btn-wa"
-                href="https://wa.me/6281213919517?text=Halo%20Bengkel%20Jaya%20Motor%2C%20mobil%20saya%20keluhannya%20starter%20cuma%20bunyi%20cetek.%20Bisa%20dibantu%20cek%3F"
-                target="_blank"
-                rel="noopener noreferrer"
-              >Chat WA, keluhan sudah tertulis</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. Layanan (Workshop Job List) + 5. Price Estimate Note -->
+    <!-- Layanan (Workshop Job List) + 5. Price Estimate Note -->
     <section id="layanan" class="section section-concrete" aria-labelledby="layanan-title">
       <div class="container">
         <div class="section-head">
@@ -407,8 +339,8 @@
         <ol class="work-order-strip">
           <li class="wo-step">
             <span class="wo-marker" aria-hidden="true"></span>
-            <h3>Ceritakan gejala via WA</h3>
-            <p>Ketuk keluhan mobilmu di atas lalu tombol hijau, atau langsung chat WA. Pesannya sudah tertulis, tinggal kirim.</p>
+            <h3>Ceritakan keluhan via WA</h3>
+            <p>Chat WA langsung, atau isi form singkat Ceritakan keluhanmu. Pesannya sudah ada templatenya, tinggal kirim.</p>
           </li>
           <li class="wo-step">
             <span class="wo-marker" aria-hidden="true"></span>
@@ -613,9 +545,9 @@
     <section id="pesan" class="section section-paper" aria-labelledby="pesan-title">
       <div class="container">
         <div class="section-head">
-          <h2 id="pesan-title" class="section-title">Pesan servis lewat WA</h2>
+          <h2 id="pesan-title" class="section-title">Ceritakan keluhanmu</h2>
           <p class="section-lead">
-            Buat yang mau cerita lebih lengkap. Isi seperlunya saja, setelah tombol hijau diketuk pesanmu terbuka di WhatsApp bengkel, tinggal tekan kirim di sana.
+            Isi nama, jenis mobil, dan keluhannya. Ketuk saran keluhan di bawah kalau bingung mulai dari mana. Setelah tombol hijau diketuk, pesanmu terbuka di WhatsApp bengkel, tinggal tekan kirim di sana.
           </p>
         </div>
 
@@ -627,19 +559,34 @@
 
           <form id="spk-form" class="spk-form" novalidate>
             <div class="field">
-              <label for="f-mobil">Mobil apa?</label>
+              <label for="f-nama">Nama</label>
+              <input id="f-nama" name="nama" type="text" autocomplete="name" placeholder="Contoh: Budi">
+            </div>
+
+            <div class="field">
+              <label for="f-mobil">Jenis mobil</label>
               <input id="f-mobil" name="mobil" type="text" placeholder="Contoh: Avanza 2015">
             </div>
 
             <div class="field">
-              <label for="f-keluhan">Keluhannya apa?</label>
+              <label for="f-keluhan">Keluhan</label>
+              <p class="chip-hint" id="chip-hint">Bingung mulai dari mana? Ketuk yang paling mirip, lalu boleh diedit:</p>
+              <div class="chip-row" role="group" aria-labelledby="chip-hint">
+                <button type="button" class="chip" data-keluhan="Aki sering tekor">Aki sering tekor</button>
+                <button type="button" class="chip" data-keluhan="Starter cuma bunyi cetek">Starter cuma bunyi cetek</button>
+                <button type="button" class="chip" data-keluhan="Lampu redup">Lampu redup</button>
+                <button type="button" class="chip" data-keluhan="Power window macet">Power window macet</button>
+                <button type="button" class="chip" data-keluhan="Klakson tidak bunyi">Klakson tidak bunyi</button>
+                <button type="button" class="chip" data-keluhan="Mobil mati saat idle">Mobil mati saat idle</button>
+              </div>
               <textarea id="f-keluhan" name="keluhan" rows="3" placeholder="Contoh: pagi hari starter cuma bunyi cetek, lampu dashboard ikut redup"></textarea>
               <p id="err-keluhan" class="field-error" role="alert" hidden></p>
             </div>
 
-            <div class="field">
-              <label for="f-rencana">Rencana datang <span class="optional">(boleh kosong)</span></label>
-              <input id="f-rencana" name="rencana" type="text" placeholder="Contoh: besok pagi, atau Sabtu jam 10">
+            <div id="saran-box" class="saran-box" aria-live="polite" hidden>
+              <p class="saran-title">Saran sebelum ke bengkel</p>
+              <ul id="saran-list" class="saran-list"></ul>
+              <p class="saran-disclaimer">Saran ini hanya langkah aman, bukan untuk bongkar kelistrikan sendiri. Kalau ragu, langsung chat WA saja.</p>
             </div>
 
             <div class="spk-footer">
