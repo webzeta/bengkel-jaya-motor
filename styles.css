@@ -318,15 +318,9 @@ textarea {
 
 .hero-grid {
   display: grid;
-  gap: 32px;
-  align-items: center;
-}
-
-@media (min-width: 960px) {
-  .hero-grid {
-    grid-template-columns: minmax(0, 1.02fr) minmax(0, 1fr);
-    gap: 44px;
-  }
+  gap: 28px;
+  align-items: start;
+  max-width: 860px;
 }
 
 .signboard {
@@ -358,6 +352,13 @@ textarea {
   letter-spacing: 0.03em;
   text-transform: uppercase;
   color: var(--ink-on-dark);
+}
+
+.signboard-title-awam {
+  font-size: clamp(2.2rem, 8vw, 3.6rem);
+  line-height: 1.02;
+  text-transform: none;
+  letter-spacing: 0.01em;
 }
 
 .signboard-subline {
@@ -426,9 +427,10 @@ textarea {
   flex: 1 1 180px;
 }
 
-/* Wiring Diagram */
+/* Wiring Diagram: kecil, di bawah hero, bukan fokus utama */
 .diagram-panel {
   margin: 0;
+  max-width: 520px;
   background-color: var(--asphalt-soft);
   border: 2px solid var(--asphalt-line);
   padding: 14px 14px 10px;

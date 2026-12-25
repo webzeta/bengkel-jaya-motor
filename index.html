@@ -39,10 +39,10 @@
       <div class="container hero-grid">
         <div class="signboard">
           <div class="signboard-frame">
-            <h1 id="hero-title" class="signboard-title">JAYA MOTOR</h1>
-            <p class="signboard-subline">KELISTRIKAN MOBIL</p>
+            <h1 id="hero-title" class="signboard-title signboard-title-awam">Aki tekor, starter cuma bunyi cetek, atau lampu redup?</h1>
+            <p class="signboard-subline">BENGKEL JAYA MOTOR KELISTRIKAN</p>
             <p class="signboard-desc">
-              Perbaikan sistem starter, dinamo ampere / alternator, kelistrikan power window, serta cek kelistrikan dan aki di Jati Padang, Pasar Minggu.
+              Bengkel khusus kelistrikan mobil di Jati Padang, Pasar Minggu, Jakarta Selatan. Chat WA saja, ceritakan keluhannya, nanti dibantu cek. Tidak perlu paham istilah teknis.
             </p>
             <dl class="signboard-meta">
               <div>
@@ -67,16 +67,14 @@
           <div class="hero-actions">
             <a
               class="btn btn-wa"
-              href="https://wa.me/6281213919517?text=Halo%20Bengkel%20Jaya%20Motor%2C%20saya%20ingin%20tanya%20perbaikan%20kelistrikan%20mobil."
+              href="https://wa.me/6281213919517?text=Halo%20Bengkel%20Jaya%20Motor%2C%20saya%20mau%20tanya%20kelistrikan%20mobil.%0AMobil%3A%0AKeluhan%3A%0ARencana%20datang%3A"
               target="_blank"
               rel="noopener noreferrer"
-            >Chat WA bengkel</a>
+            >Chat WA, langsung tanya</a>
             <a
               class="btn btn-maps"
-              href="https://maps.app.goo.gl/gQC5ik4JfnYUq2Y97"
-              target="_blank"
-              rel="noopener noreferrer"
-            >Lihat rute di Maps</a>
+              href="#gejala"
+            >Pilih keluhan mobilmu</a>
           </div>
         </div>
 
@@ -274,7 +272,7 @@
         <div class="section-head">
           <h2 id="gejala-title" class="section-title">Mobilmu gejalanya apa?</h2>
           <p class="section-lead">
-            Ketuk gejala yang paling mirip dengan mobilmu. Setelah itu tinggal isi nama, lalu kirim ke WA bengkel.
+            Ketuk keluhan yang paling mirip, lalu ketuk tombol hijau. WhatsApp terbuka dengan keluhanmu sudah tertulis, tinggal kirim.
           </p>
         </div>
 
@@ -322,9 +320,13 @@
             </div>
 
             <div class="symptom-actions">
-              <a href="#pesan" id="res-fill-form" class="btn btn-wa">
-                Lanjut, isi nama dan kirim ke WA
-              </a>
+              <a
+                id="res-wa-link"
+                class="btn btn-wa"
+                href="https://wa.me/6281213919517?text=Halo%20Bengkel%20Jaya%20Motor%2C%20mobil%20saya%20keluhannya%20starter%20cuma%20bunyi%20cetek.%20Bisa%20dibantu%20cek%3F"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Chat WA, keluhan sudah tertulis</a>
             </div>
           </div>
         </div>
@@ -406,7 +408,7 @@
           <li class="wo-step">
             <span class="wo-marker" aria-hidden="true"></span>
             <h3>Ceritakan gejala via WA</h3>
-            <p>Ketuk gejala mobilmu di atas, isi nama, lalu kirim. Atau langsung chat WA dari tombol hijau di bawah layar.</p>
+            <p>Ketuk keluhan mobilmu di atas lalu tombol hijau, atau langsung chat WA. Pesannya sudah tertulis, tinggal kirim.</p>
           </li>
           <li class="wo-step">
             <span class="wo-marker" aria-hidden="true"></span>
@@ -449,7 +451,7 @@
           <p>Mobil Jepang lain, tanya via WA</p>
           <a
             class="btn btn-yellow"
-            href="https://wa.me/6281213919517?text=Halo%20Bengkel%20Jaya%20Motor%2C%20apakah%20bisa%20menangani%20kelistrikan%20untuk%20mobil%20saya%3F"
+            href="https://wa.me/6281213919517?text=Halo%20Bengkel%20Jaya%20Motor%2C%20saya%20mau%20tanya%20kelistrikan%20mobil.%0AMobil%3A%0AKeluhan%3A%0ARencana%20datang%3A"
             target="_blank"
             rel="noopener noreferrer"
           >Tanya tipe mobil via WA</a>
@@ -555,7 +557,7 @@
             >Buka rute ke bengkel</a>
             <a
               class="btn btn-wa"
-              href="https://wa.me/6281213919517"
+              href="https://wa.me/6281213919517?text=Halo%20Bengkel%20Jaya%20Motor%2C%20saya%20mau%20tanya%20kelistrikan%20mobil.%0AMobil%3A%0AKeluhan%3A%0ARencana%20datang%3A"
               target="_blank"
               rel="noopener noreferrer"
             >Chat WA bengkel</a>
@@ -613,7 +615,7 @@
         <div class="section-head">
           <h2 id="pesan-title" class="section-title">Pesan servis lewat WA</h2>
           <p class="section-lead">
-            Cukup isi nama. Kolom lain boleh dikosongkan. Setelah tombol hijau diketuk, pesanmu terbuka di WhatsApp bengkel, tinggal tekan kirim di sana.
+            Buat yang mau cerita lebih lengkap. Isi seperlunya saja, setelah tombol hijau diketuk pesanmu terbuka di WhatsApp bengkel, tinggal tekan kirim di sana.
           </p>
         </div>
 
@@ -624,116 +626,35 @@
           </div>
 
           <form id="spk-form" class="spk-form" novalidate>
-            <div class="form-row-2">
-              <div class="field">
-                <label for="f-nama">Nama <span class="req" aria-hidden="true">*</span></label>
-                <input
-                  id="f-nama"
-                  name="nama"
-                  type="text"
-                  autocomplete="name"
-                  placeholder="Nama lengkap atau panggilan"
-                  required
-                >
-                <p id="err-nama" class="field-error" role="alert" hidden></p>
-              </div>
-
-              <div class="field">
-                <label for="f-mobil">Mobil apa? <span class="optional">(boleh kosong)</span></label>
-                <input
-                  id="f-mobil"
-                  name="mobil"
-                  type="text"
-                  placeholder="contoh: Avanza 2015"
-                >
-                <p id="err-mobil" class="field-error" role="alert" hidden></p>
-              </div>
-            </div>
-
-            <p id="gejala-attached" class="gejala-attached" role="status">
-              Gejala dari pilihan di atas sudah terpasang di form ini: <strong id="gejala-attached-text">Starter cuma bunyi cetek</strong>. Kamu masih bisa mengubahnya di kolom gejala.
-            </p>
-
-            <div class="form-row-2">
-              <div class="field">
-                <label for="f-gejala">Gejala</label>
-                <input
-                  id="f-gejala"
-                  name="gejala"
-                  type="text"
-                  value="Starter cuma bunyi cetek"
-                  placeholder="Gejala yang dirasakan mobil"
-                >
-              </div>
-
-              <div class="field">
-                <label for="f-layanan">Layanan terkait</label>
-                <select id="f-layanan" name="layanan">
-                  <option value="Perbaikan sistem starter">Perbaikan sistem starter</option>
-                  <option value="Dinamo ampere / alternator">Dinamo ampere / alternator</option>
-                  <option value="Kelistrikan power window">Kelistrikan power window</option>
-                  <option value="Cek kelistrikan dan aki">Cek kelistrikan dan aki</option>
-                  <option value="Lainnya / belum yakin">Lainnya / belum yakin</option>
-                </select>
-              </div>
+            <div class="field">
+              <label for="f-mobil">Mobil apa?</label>
+              <input id="f-mobil" name="mobil" type="text" placeholder="Contoh: Avanza 2015">
             </div>
 
             <div class="field">
-              <label for="f-keluhan">Cerita keluhannya <span class="optional">(boleh kosong)</span></label>
-              <textarea
-                id="f-keluhan"
-                name="keluhan"
-                rows="4"
-                placeholder="Contoh: pagi hari starter cuma bunyi cetek dan lampu dashboard redup"
-              ></textarea>
+              <label for="f-keluhan">Keluhannya apa?</label>
+              <textarea id="f-keluhan" name="keluhan" rows="3" placeholder="Contoh: pagi hari starter cuma bunyi cetek, lampu dashboard ikut redup"></textarea>
               <p id="err-keluhan" class="field-error" role="alert" hidden></p>
             </div>
 
-            <fieldset class="field-group">
-              <legend>Rencana datang <span class="optional">(boleh kosong)</span></legend>
-              <div class="form-row-2">
-                <div class="field">
-                  <label for="f-hari">Hari</label>
-                  <select id="f-hari" name="hari">
-                    <option value="Senin">Senin</option>
-                    <option value="Selasa">Selasa</option>
-                    <option value="Rabu">Rabu</option>
-                    <option value="Kamis">Kamis</option>
-                    <option value="Jumat">Jumat</option>
-                    <option value="Sabtu">Sabtu</option>
-                    <option value="Minggu (konfirmasi via WA)">Minggu (konfirmasi via WA)</option>
-                  </select>
-                </div>
-
-                <div class="field">
-                  <label for="f-jam">Jam perkiraan</label>
-                  <select id="f-jam" name="jam">
-                    <option value="09.00-11.00 WIB">09.00-11.00 WIB</option>
-                    <option value="11.00-13.00 WIB">11.00-13.00 WIB</option>
-                    <option value="13.00-15.00 WIB">13.00-15.00 WIB</option>
-                    <option value="15.00-17.00 WIB">15.00-17.00 WIB</option>
-                    <option value="jam konfirmasi via WA">Konfirmasi via WA</option>
-                  </select>
-                </div>
-              </div>
-              <p id="sunday-note" class="inline-note" hidden>
-                Jam buka hari Minggu belum terkonfirmasi. Mohon tunggu balasan WhatsApp sebelum datang ke bengkel.
-              </p>
-            </fieldset>
+            <div class="field">
+              <label for="f-rencana">Rencana datang <span class="optional">(boleh kosong)</span></label>
+              <input id="f-rencana" name="rencana" type="text" placeholder="Contoh: besok pagi, atau Sabtu jam 10">
+            </div>
 
             <div class="spk-footer">
-              <p class="spk-hint">Yang wajib hanya nama. Sisanya boleh kosong, nanti bisa dilanjutkan lewat chat.</p>
+              <p class="spk-hint">Malas isi form? Tombol Chat WA di bawah layar juga bisa, pesannya sudah ada templatenya.</p>
               <button type="submit" class="btn btn-wa btn-submit">Kirim ke WA bengkel</button>
             </div>
           </form>
 
           <div id="spk-feedback" class="spk-feedback" role="status" aria-live="polite" hidden>
-            <p class="feedback-title">Draft pesan WhatsApp siap dikirim.</p>
+            <p class="feedback-title">Pesan WhatsApp siap dikirim.</p>
             <p id="feedback-text" class="feedback-text"></p>
             <a
               id="feedback-link"
               class="btn btn-outline-dark"
-              href="https://wa.me/6281213919517"
+              href="https://wa.me/6281213919517?text=Halo%20Bengkel%20Jaya%20Motor%2C%20saya%20mau%20tanya%20kelistrikan%20mobil.%0AMobil%3A%0AKeluhan%3A%0ARencana%20datang%3A"
               target="_blank"
               rel="noopener noreferrer"
             >Buka ulang di WhatsApp</a>
@@ -760,7 +681,7 @@
   <nav class="mobile-bar" aria-label="Aksi cepat mobile">
     <a
       class="mobile-bar-btn mobile-bar-wa"
-      href="https://wa.me/6281213919517?text=Halo%20Bengkel%20Jaya%20Motor%2C%20saya%20ingin%20tanya%20perbaikan%20kelistrikan%20mobil."
+      href="https://wa.me/6281213919517?text=Halo%20Bengkel%20Jaya%20Motor%2C%20saya%20mau%20tanya%20kelistrikan%20mobil.%0AMobil%3A%0AKeluhan%3A%0ARencana%20datang%3A"
       target="_blank"
       rel="noopener noreferrer"
     >Chat WA</a>
