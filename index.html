@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bengkel Jaya Motor Kelistrikan | Spesialis Kelistrikan Mobil Jakarta Selatan</title>
+  <meta name="description" content="Bengkel Jaya Motor Kelistrikan di Jati Padang, Pasar Minggu, Jakarta Selatan. Perbaikan sistem starter, dinamo ampere/alternator, power window, serta cek kelistrikan dan aki. Senin-Sabtu 09.00-17.00 WIB.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#awal" aria-label="Beranda Bengkel Jaya Motor Kelistrikan">
+        <span class="brand-mark" aria-hidden="true">J</span>
+        <span class="brand-text">
+          <strong>JAYA MOTOR</strong>
+          <span>Kelistrikan Mobil</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <a href="#gejala">Gejala</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#lokasi">Lokasi</a>
+        <a href="#pesan" class="nav-cta">Pesan layanan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <!-- 1. Signboard Hero + Wiring Diagram -->
+    <section id="awal" class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="signboard">
+          <div class="signboard-frame">
+            <h1 id="hero-title" class="signboard-title">JAYA MOTOR</h1>
+            <p class="signboard-subline">KELISTRIKAN MOBIL</p>
+            <p class="signboard-desc">
+              Perbaikan sistem starter, dinamo ampere / alternator, kelistrikan power window, serta cek kelistrikan dan aki di Jati Padang, Pasar Minggu.
+            </p>
+            <dl class="signboard-meta">
+              <div>
+                <dt>Alamat</dt>
+                <dd>Jl. Jati Padang Baru Blok H, Jati Padang, Jakarta Selatan</dd>
+              </div>
+              <div>
+                <dt>Jam buka</dt>
+                <dd>Senin-Sabtu 09.00-17.00 WIB</dd>
+              </div>
+              <div>
+                <dt>Hari Minggu</dt>
+                <dd>Minggu: konfirmasi via WA</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero-actions">
+            <a
+              class="btn btn-wa"
+              href="https://wa.me/6281213919517?text=Halo%20Bengkel%20Jaya%20Motor%2C%20saya%20ingin%20tanya%20perbaikan%20kelistrikan%20mobil."
+              target="_blank"
+              rel="noopener noreferrer"
+            >Chat WA bengkel</a>
+            <a
+              class="btn btn-maps"
+              href="https://maps.app.goo.gl/gQC5ik4JfnYUq2Y97"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Lihat rute di Maps</a>
+          </div>
+        </div>
+
+        <figure class="diagram-panel">
+          <div class="diagram-header">
+            <span class="diagram-kicker">Skema jalur kelistrikan</span>
+            <span class="diagram-spec">12V DC</span>
+          </div>
+
+          <svg
+            class="wiring-svg"
+            viewBox="0 0 560 390"
+            role="img"
+            aria-labelledby="wiring-title wiring-desc"
+          >
+            <title id="wiring-title">Skema jalur kelistrikan mobil Bengkel Jaya Motor</title>
+            <desc id="wiring-desc">Diagram sederhana menampilkan hubungan antara aki 12 volt, alternator atau dinamo ampere, motor starter, kotak sekring, dan kelistrikan power window.</desc>
+
+            <!-- Subtle sketch grid ticks at corners -->
+            <g stroke="#3A352C" stroke-width="1">
+              <line x1="12" y1="12" x2="26" y2="12"/>
+              <line x1="12" y1="12" x2="12" y2="26"/>
+              <line x1="548" y1="12" x2="534" y2="12"/>
+              <line x1="548" y1="12" x2="548" y2="26"/>
+              <line x1="12" y1="354" x2="26" y2="354"/>
+              <line x1="12" y1="354" x2="12" y2="340"/>
+              <line x1="548" y1="354" x2="534" y2="354"/>
+              <line x1="548" y1="354" x2="548" y2="340"/>
+            </g>
+
+            <!-- Base static wires (dark cream/concrete backbone) -->
+            <g fill="none" stroke="#4D473B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <!-- Ground from Aki (-) -->
+              <path d="M 74 60 L 74 44 L 28 44 L 28 120"/>
+              <!-- Charging + Main positive rail -->
+              <path d="M 432 82 L 414 82 L 414 48 L 126 48 L 126 60"/>
+              <!-- Starter + Fuse main feed -->
+              <path d="M 184 48 L 184 248 L 150 248"/>
+              <!-- Fuse feed -->
+              <path d="M 184 176 L 222 176"/>
+              <!-- Fuse to Power Window -->
+              <path d="M 338 176 L 372 176 L 372 276 L 408 276"/>
+              <!-- Sense/Control wire Fuse -> Alternator -->
+              <path d="M 280 142 L 280 108 L 430 108"/>
+            </g>
+
+            <!-- Animated current flow dashes (main power wires) -->
+            <g class="wire-flow wire-flow-main" fill="none" stroke="#F2B705" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M 432 82 L 414 82 L 414 48 L 126 48 L 126 60"/>
+              <path d="M 184 48 L 184 248 L 150 248"/>
+              <path d="M 184 176 L 222 176"/>
+              <path d="M 338 176 L 372 176 L 372 276 L 408 276"/>
+            </g>
+
+            <!-- Animated sense wire dash (control path) -->
+            <g class="wire-flow wire-flow-sense" fill="none" stroke="#DDD5C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M 280 142 L 280 108 L 430 108"/>
+            </g>
+
+            <!-- Wire label -->
+            <text x="270" y="38" text-anchor="middle" class="svg-note">JALUR PENGISIAN B+</text>
+
+            <!-- Junction nodes -->
+            <g fill="#F2B705" stroke="#171512" stroke-width="2">
+              <circle cx="184" cy="48" r="4.5"/>
+              <circle cx="184" cy="176" r="4.5"/>
+              <circle cx="126" cy="48" r="4"/>
+            </g>
+
+            <!-- Ground symbols -->
+            <g stroke="#DDD5C2" stroke-width="2" stroke-linecap="round">
+              <!-- Aki GND -->
+              <line x1="16" y1="120" x2="40" y2="120"/>
+              <line x1="20" y1="127" x2="36" y2="127"/>
+              <line x1="24" y1="134" x2="32" y2="134"/>
+              <!-- Starter GND -->
+              <line x1="103" y1="306" x2="103" y2="318"/>
+              <line x1="92" y1="318" x2="114" y2="318"/>
+              <line x1="96" y1="324" x2="110" y2="324"/>
+              <!-- Alternator GND -->
+              <line x1="497" y1="124" x2="522" y2="124"/>
+              <line x1="522" y1="124" x2="522" y2="138"/>
+              <line x1="513" y1="138" x2="531" y2="138"/>
+              <line x1="517" y1="144" x2="527" y2="144"/>
+            </g>
+            <text x="28" y="150" text-anchor="middle" class="svg-note">GND</text>
+
+            <!-- Component 1: AKI 12V -->
+            <g class="svg-part" transform="translate(52, 60)">
+              <rect x="14" y="-6" width="16" height="8" rx="1" fill="#DDD5C2"/>
+              <rect x="66" y="-6" width="16" height="8" rx="1" fill="#F2B705"/>
+              <path d="M 3 4 L 93 2 L 95 72 L 2 74 Z" fill="#211E19" stroke="#F2ECDF" stroke-width="2.4" stroke-linejoin="round"/>
+              <line x1="2" y1="22" x2="94" y2="20" stroke="#DDD5C2" stroke-width="1.5"/>
+              <text x="22" y="17" text-anchor="middle" class="svg-symbol">-</text>
+              <text x="74" y="16" text-anchor="middle" class="svg-symbol svg-accent">+</text>
+              <text x="48" y="45" text-anchor="middle" class="svg-inner">12V</text>
+              <line x1="20" y1="56" x2="76" y2="55" stroke="#5A5346" stroke-width="2"/>
+            </g>
+            <text x="100" y="155" text-anchor="middle" class="svg-label">AKI 12V</text>
+            <text x="100" y="170" text-anchor="middle" class="svg-sub">SUMBER ARUS</text>
+
+            <!-- Component 2: ALTERNATOR / DINAMO -->
+            <g class="svg-part" transform="translate(468, 100)">
+              <!-- Mounting ears -->
+              <rect x="-44" y="-12" width="14" height="24" rx="2" fill="#211E19" stroke="#F2ECDF" stroke-width="2"/>
+              <!-- Outer housing -->
+              <circle cx="0" cy="0" r="38" fill="#211E19" stroke="#F2ECDF" stroke-width="2.5"/>
+              <!-- Vent slots -->
+              <circle cx="0" cy="0" r="28" fill="none" stroke="#5A5346" stroke-width="1.6" stroke-dasharray="6 5"/>
+              <!-- Pulley -->
+              <circle cx="0" cy="0" r="13" fill="#171512" stroke="#F2B705" stroke-width="2.5"/>
+              <circle cx="0" cy="0" r="4" fill="#F2B705"/>
+              <!-- Cooling spokes -->
+              <line x1="-18" y1="-18" x2="-10" y2="-10" stroke="#DDD5C2" stroke-width="1.8"/>
+              <line x1="18" y1="-18" x2="10" y2="-10" stroke="#DDD5C2" stroke-width="1.8"/>
+              <line x1="-18" y1="18" x2="-10" y2="10" stroke="#DDD5C2" stroke-width="1.8"/>
+              <line x1="18" y1="18" x2="10" y2="10" stroke="#DDD5C2" stroke-width="1.8"/>
+              <!-- B+ tag -->
+              <circle cx="-36" cy="-18" r="4" fill="#F2B705"/>
+            </g>
+            <text x="468" y="162" text-anchor="middle" class="svg-label">ALTERNATOR</text>
+            <text x="468" y="177" text-anchor="middle" class="svg-sub">DINAMO AMPERE</text>
+
+            <!-- Component 3: KOTAK SEKRING -->
+            <g class="svg-part" transform="translate(222, 142)">
+              <path d="M 2 2 L 114 1 L 116 66 L 1 68 Z" fill="#211E19" stroke="#F2ECDF" stroke-width="2.4" stroke-linejoin="round"/>
+              <!-- 4 blade fuses -->
+              <rect x="14" y="16" width="16" height="32" rx="2" fill="#171512" stroke="#DDD5C2" stroke-width="1.8"/>
+              <path d="M 19 32 L 22 25 L 25 32 L 27 28" fill="none" stroke="#F2B705" stroke-width="1.8"/>
+              <rect x="38" y="16" width="16" height="32" rx="2" fill="#171512" stroke="#DDD5C2" stroke-width="1.8"/>
+              <path d="M 43 32 L 46 25 L 49 32 L 51 28" fill="none" stroke="#F2B705" stroke-width="1.8"/>
+              <rect x="62" y="16" width="16" height="32" rx="2" fill="#171512" stroke="#DDD5C2" stroke-width="1.8"/>
+              <path d="M 67 32 L 70 25 L 73 32 L 75 28" fill="none" stroke="#F2B705" stroke-width="1.8"/>
+              <rect x="86" y="16" width="16" height="32" rx="2" fill="#171512" stroke="#DDD5C2" stroke-width="1.8"/>
+              <path d="M 91 32 L 94 25 L 97 32 L 99 28" fill="none" stroke="#DDD5C2" stroke-width="1.8"/>
+              <text x="58" y="61" text-anchor="middle" class="svg-tiny">F1  F2  F3  F4</text>
+            </g>
+            <text x="280" y="232" text-anchor="middle" class="svg-label">KOTAK SEKRING</text>
+            <text x="280" y="247" text-anchor="middle" class="svg-sub">PENGAMAN JALUR</text>
+
+            <!-- Component 4: MOTOR STARTER -->
+            <g class="svg-part" transform="translate(52, 232)">
+              <!-- Solenoid piggyback -->
+              <rect x="28" y="4" width="60" height="24" rx="4" fill="#211E19" stroke="#F2B705" stroke-width="2.2"/>
+              <line x1="88" y1="16" x2="98" y2="16" stroke="#F2B705" stroke-width="2.4"/>
+              <text x="58" y="20" text-anchor="middle" class="svg-tiny svg-accent">SOLENOID</text>
+              <!-- Starter body -->
+              <rect x="14" y="30" width="88" height="44" rx="6" fill="#211E19" stroke="#F2ECDF" stroke-width="2.4"/>
+              <!-- Drive gear snout -->
+              <rect x="0" y="40" width="14" height="24" rx="2" fill="#211E19" stroke="#DDD5C2" stroke-width="2"/>
+              <line x1="6" y1="40" x2="6" y2="64" stroke="#DDD5C2" stroke-width="1.5"/>
+              <!-- Body lines -->
+              <line x1="36" y1="30" x2="36" y2="74" stroke="#5A5346" stroke-width="1.8"/>
+              <line x1="80" y1="30" x2="80" y2="74" stroke="#5A5346" stroke-width="1.8"/>
+              <text x="58" y="56" text-anchor="middle" class="svg-inner">M</text>
+            </g>
+            <text x="103" y="341" text-anchor="middle" class="svg-label">MOTOR STARTER</text>
+            <text x="103" y="355" text-anchor="middle" class="svg-sub">PENGGERAK AWAL</text>
+
+            <!-- Component 5: POWER WINDOW -->
+            <g class="svg-part" transform="translate(406, 212)">
+              <!-- Door frame outline -->
+              <path d="M 18 2 L 106 2 L 114 48 L 114 96 L 2 96 L 2 44 Z" fill="#211E19" stroke="#F2ECDF" stroke-width="2.4" stroke-linejoin="round"/>
+              <!-- Glass pane -->
+              <path d="M 22 10 L 98 10 L 104 44 L 10 44 Z" fill="#171512" stroke="#DDD5C2" stroke-width="1.6"/>
+              <!-- Lift rail X scissor -->
+              <line x1="24" y1="44" x2="86" y2="78" stroke="#F2B705" stroke-width="2"/>
+              <line x1="82" y1="44" x2="28" y2="78" stroke="#DDD5C2" stroke-width="1.8"/>
+              <!-- Motor circle -->
+              <circle cx="56" cy="70" r="10" fill="#171512" stroke="#F2B705" stroke-width="2"/>
+              <circle cx="56" cy="70" r="3" fill="#F2B705"/>
+              <!-- Switch toggle -->
+              <rect x="14" y="64" width="16" height="10" rx="2" fill="#DDD5C2"/>
+              <!-- Up/down indicator -->
+              <path d="M 60 22 L 56 16 L 52 22 M 60 30 L 56 36 L 52 30" fill="none" stroke="#F2B705" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+            <text x="464" y="330" text-anchor="middle" class="svg-label">POWER WINDOW</text>
+            <text x="464" y="344" text-anchor="middle" class="svg-sub">SAKLAR &amp; MOTOR</text>
+
+            <!-- Legend strip -->
+            <line x1="20" y1="366" x2="540" y2="366" stroke="#3A352C" stroke-width="1"/>
+            <line x1="28" y1="379" x2="58" y2="379" stroke="#F2B705" stroke-width="2.5" stroke-dasharray="6 4"/>
+            <text x="66" y="383" class="svg-note">ARUS UTAMA</text>
+            <line x1="172" y1="379" x2="202" y2="379" stroke="#DDD5C2" stroke-width="1.8" stroke-dasharray="4 4"/>
+            <text x="210" y="383" class="svg-note">JALUR KONTROL</text>
+            <text x="532" y="383" text-anchor="end" class="svg-note">ILUSTRASI BAGIAN YANG DITANGANI</text>
+          </svg>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. Interactive Symptom Checker -->
+    <section id="gejala" class="section section-paper" aria-labelledby="gejala-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="gejala-title" class="section-title">Mobilmu gejalanya apa?</h2>
+          <p class="section-lead">
+            Pilih gejala yang paling mirip untuk melihat bagian yang biasanya dicek lebih dulu. Ini bukan diagnosis pasti sebelum mobil diperiksa langsung.
+          </p>
+        </div>
+
+        <div class="symptom-layout">
+          <div class="symptom-list" role="group" aria-label="Pilih gejala kelistrikan mobil">
+            <button type="button" class="symptom-btn" data-symptom="starter-cetek" aria-pressed="true" aria-controls="symptom-result">
+              <span class="symptom-btn-text">Starter cuma bunyi cetek</span>
+            </button>
+            <button type="button" class="symptom-btn" data-symptom="aki-tekor" aria-pressed="false" aria-controls="symptom-result">
+              <span class="symptom-btn-text">Aki sering tekor</span>
+            </button>
+            <button type="button" class="symptom-btn" data-symptom="lampu-redup" aria-pressed="false" aria-controls="symptom-result">
+              <span class="symptom-btn-text">Lampu redup saat mesin hidup</span>
+            </button>
+            <button type="button" class="symptom-btn" data-symptom="power-window" aria-pressed="false" aria-controls="symptom-result">
+              <span class="symptom-btn-text">Power window macet</span>
+            </button>
+            <button type="button" class="symptom-btn" data-symptom="sekring-putus" aria-pressed="false" aria-controls="symptom-result">
+              <span class="symptom-btn-text">Sekring putus terus</span>
+            </button>
+          </div>
+
+          <div id="symptom-result" class="symptom-sheet" aria-live="polite" aria-atomic="true">
+            <div class="symptom-sheet-head">
+              <span class="sheet-tag">Catatan pengecekan awal</span>
+              <h3 id="res-title" class="symptom-res-title">Starter cuma bunyi cetek</h3>
+            </div>
+
+            <div class="symptom-res-body">
+              <div class="res-block">
+                <p class="res-label">Kemungkinan area masalah</p>
+                <p id="res-area">Biasanya dicek dari tegangan aki saat distarter, kondisi terminal aki, relay atau solenoid starter, lalu arang (brush) di motor starter.</p>
+              </div>
+              <div class="res-block">
+                <p class="res-label">Layanan terkait</p>
+                <p id="res-service" class="res-service-name">Perbaikan sistem starter</p>
+              </div>
+              <div class="res-block">
+                <p class="res-label">Saran sebelum ke bengkel</p>
+                <p id="res-note">Hindari memaksa kunci kontak berkali-kali agar aki tidak cepat drop. Ceritakan apakah lampu dashboard ikut mati saat bunyi cetek.</p>
+              </div>
+            </div>
+
+            <div class="symptom-actions">
+              <a
+                id="res-wa-link"
+                class="btn btn-wa"
+                href="https://wa.me/6281213919517?text=Halo%20Bengkel%20Jaya%20Motor%2C%20mobil%20saya%20mengalami%20gejala%3A%20Starter%20cuma%20bunyi%20cetek.%20Mohon%20info%20pengecekan%20dan%20jadwal."
+                target="_blank"
+                rel="noopener noreferrer"
+              >Kirim keluhan via WA</a>
+              <button type="button" id="res-fill-form" class="btn btn-outline-dark">
+                Cek gejala mobil di form
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Layanan (Workshop Job List) + 5. Price Estimate Note -->
+    <section id="layanan" class="section section-concrete" aria-labelledby="layanan-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="layanan-title" class="section-title">Daftar pekerjaan bengkel</h2>
+          <p class="section-lead">
+            Pengerjaan difokuskan pada jalur kelistrikan utama mobil harian. Komponen diperiksa dulu sebelum ditentukan tindakan perbaikannya.
+          </p>
+        </div>
+
+        <div class="job-board">
+          <div class="job-board-head" aria-hidden="true">
+            <span>Jenis pekerjaan</span>
+            <span>Yang dicek dan dikerjakan</span>
+            <span class="col-price">Estimasi awal</span>
+          </div>
+
+          <ul class="job-list">
+            <li class="job-row">
+              <div class="job-name">Perbaikan sistem starter</div>
+              <div class="job-detail">
+                Pengecekan motor starter, solenoid, relay, arang (brush), kabel massa, dan respon tegangan aki saat mesin coba dinyalakan.
+              </div>
+              <div class="job-price" data-label="Estimasi awal">Konfirmasi setelah dicek</div>
+            </li>
+            <li class="job-row">
+              <div class="job-name">Dinamo ampere / alternator</div>
+              <div class="job-detail">
+                Pengecekan output pengisian ke aki, kondisi regulator/IC, dioda, arang, serta kekencangan kabel jalur pengisian.
+              </div>
+              <div class="job-price" data-label="Estimasi awal">Rp500-800 ribu*</div>
+            </li>
+            <li class="job-row">
+              <div class="job-name">Kelistrikan power window</div>
+              <div class="job-detail">
+                Pengecekan saklar pintu, motor power window, kabel di lipatan pintu yang rentan putus, dan jalur sekring terkait.
+              </div>
+              <div class="job-price" data-label="Estimasi awal">Konfirmasi setelah dicek</div>
+            </li>
+            <li class="job-row">
+              <div class="job-name">Cek kelistrikan dan aki</div>
+              <div class="job-detail">
+                Pengukuran tegangan aki, kondisi kepala dan terminal aki, pemeriksaan arus bocor (parasitic drain), kotak sekring, dan kelistrikan lampu.
+              </div>
+              <div class="job-price" data-label="Estimasi awal">Mulai Rp150 ribu*</div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- 5. Estimasi harga note -->
+        <aside class="estimate-note" aria-label="Catatan estimasi harga">
+          <p class="estimate-main">
+            *Cek kelistrikan mulai Rp150 ribu; dinamo/alternator Rp500-800 ribu tergantung kerusakan.
+          </p>
+          <p class="estimate-disclaimer">
+            Estimasi dari sumber pihak ketiga. Harga pasti setelah dicek, konfirmasi via WA.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 4. Alur Pengerjaan (Work-order strip) -->
+    <section id="alur" class="section section-paper" aria-labelledby="alur-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="alur-title" class="section-title">Alur pengerjaan</h2>
+          <p class="section-lead">
+            Tahapan pemesanan dan pemeriksaan sederhana supaya kondisi mobil dan biayanya jelas sejak awal.
+          </p>
+        </div>
+
+        <ol class="work-order-strip">
+          <li class="wo-step">
+            <span class="wo-marker" aria-hidden="true"></span>
+            <h3>Ceritakan gejala via WA</h3>
+            <p>Kirim merek/tipe mobil dan keluhan singkat lewat WhatsApp atau form SPK di bawah.</p>
+          </li>
+          <li class="wo-step">
+            <span class="wo-marker" aria-hidden="true"></span>
+            <h3>Datang sesuai jam buka</h3>
+            <p>Kunjungi bengkel pada Senin-Sabtu 09.00-17.00 WIB. Untuk hari Minggu, konfirmasi dulu via WA.</p>
+          </li>
+          <li class="wo-step">
+            <span class="wo-marker" aria-hidden="true"></span>
+            <h3>Dicek dulu baru estimasi biaya</h3>
+            <p>Bagian yang bermasalah diperiksa langsung agar perkiraan biaya sesuai kerusakan sebenarnya.</p>
+          </li>
+          <li class="wo-step">
+            <span class="wo-marker" aria-hidden="true"></span>
+            <h3>Kerjakan setelah kamu setuju</h3>
+            <p>Perbaikan baru dilanjutkan setelah kamu menyetujui rincian pekerjaan dan estimasi biayanya.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 6. Mobil yang sering ditangani -->
+    <section id="mobil" class="section section-asphalt" aria-labelledby="mobil-title">
+      <div class="container cars-strip">
+        <div class="cars-copy">
+          <h2 id="mobil-title" class="section-title section-title-light">Sering menangani</h2>
+          <p class="cars-disclaimer">
+            Beberapa model mobil Jepang yang sering masuk ke bengkel. Ini bukan daftar garansi layanan; untuk tipe lain silakan tanya via WA.
+          </p>
+        </div>
+
+        <div class="cars-list" aria-label="Contoh model mobil yang sering ditangani">
+          <span>Avanza</span>
+          <span class="cars-dot" aria-hidden="true"></span>
+          <span>Jazz</span>
+          <span class="cars-dot" aria-hidden="true"></span>
+          <span>Grand Livina</span>
+        </div>
+
+        <div class="cars-other">
+          <p>Mobil Jepang lain, tanya via WA</p>
+          <a
+            class="btn btn-yellow"
+            href="https://wa.me/6281213919517?text=Halo%20Bengkel%20Jaya%20Motor%2C%20apakah%20bisa%20menangani%20kelistrikan%20untuk%20mobil%20saya%3F"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Tanya tipe mobil via WA</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Lokasi dan Jam -->
+    <section id="lokasi" class="section section-concrete" aria-labelledby="lokasi-title">
+      <div class="container location-grid">
+        <div class="location-info">
+          <h2 id="lokasi-title" class="section-title">Lokasi dan jam buka</h2>
+          <address class="workshop-address">
+            <strong>BENGKEL JAYA MOTOR KELISTRIKAN</strong><br>
+            Jl. Jati Padang Baru Blok H, RT.12/RW.6,<br>
+            Jati Padang, Ps. Minggu,<br>
+            Kota Jakarta Selatan, DKI Jakarta 12540
+          </address>
+
+          <p class="phone-row">
+            <span class="phone-label">Telepon / WhatsApp</span>
+            <a class="phone-link" href="tel:+6281213919517">0812-1391-9517</a>
+          </p>
+
+          <div class="location-actions">
+            <a
+              class="btn btn-dark"
+              href="https://maps.app.goo.gl/gQC5ik4JfnYUq2Y97"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Buka rute ke bengkel</a>
+            <a
+              class="btn btn-wa"
+              href="https://wa.me/6281213919517"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Chat WA bengkel</a>
+          </div>
+        </div>
+
+        <div class="hours-box">
+          <h3 class="hours-title">Jadwal operasional</h3>
+          <table class="hours-table">
+            <caption class="sr-only">Jam operasional Bengkel Jaya Motor Kelistrikan</caption>
+            <thead>
+              <tr>
+                <th scope="col">Hari</th>
+                <th scope="col">Jam</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Senin</th>
+                <td>09.00-17.00 WIB</td>
+              </tr>
+              <tr>
+                <th scope="row">Selasa</th>
+                <td>09.00-17.00 WIB</td>
+              </tr>
+              <tr>
+                <th scope="row">Rabu</th>
+                <td>09.00-17.00 WIB</td>
+              </tr>
+              <tr>
+                <th scope="row">Kamis</th>
+                <td>09.00-17.00 WIB</td>
+              </tr>
+              <tr>
+                <th scope="row">Jumat</th>
+                <td>09.00-17.00 WIB</td>
+              </tr>
+              <tr>
+                <th scope="row">Sabtu</th>
+                <td>09.00-17.00 WIB</td>
+              </tr>
+              <tr class="hours-sunday">
+                <th scope="row">Minggu</th>
+                <td>Konfirmasi via WA</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Form Pesan Layanan (SPK) -->
+    <section id="pesan" class="section section-paper" aria-labelledby="pesan-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="pesan-title" class="section-title">Form pesan layanan</h2>
+          <p class="section-lead">
+            Isi ringkas seperti surat perintah kerja. Saat dikirim, pesan otomatis dirangkai dan dibuka di WhatsApp bengkel.
+          </p>
+        </div>
+
+        <div class="spk-sheet">
+          <div class="spk-header">
+            <span class="spk-title">SURAT PERINTAH KERJA (DRAFT WA)</span>
+            <span class="spk-loc">Jati Padang, Jakarta Selatan</span>
+          </div>
+
+          <form id="spk-form" class="spk-form" novalidate>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="f-nama">Nama <span class="req" aria-hidden="true">*</span></label>
+                <input
+                  id="f-nama"
+                  name="nama"
+                  type="text"
+                  autocomplete="name"
+                  placeholder="Nama lengkap atau panggilan"
+                  required
+                >
+                <p id="err-nama" class="field-error" role="alert" hidden></p>
+              </div>
+
+              <div class="field">
+                <label for="f-mobil">Mobil dan tipe <span class="req" aria-hidden="true">*</span></label>
+                <input
+                  id="f-mobil"
+                  name="mobil"
+                  type="text"
+                  placeholder="contoh: Avanza 2015"
+                  required
+                >
+                <p id="err-mobil" class="field-error" role="alert" hidden></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-layanan">Layanan</label>
+              <select id="f-layanan" name="layanan">
+                <option value="Perbaikan sistem starter">Perbaikan sistem starter</option>
+                <option value="Dinamo ampere / alternator">Dinamo ampere / alternator</option>
+                <option value="Kelistrikan power window">Kelistrikan power window</option>
+                <option value="Cek kelistrikan dan aki">Cek kelistrikan dan aki</option>
+                <option value="Lainnya / belum yakin">Lainnya / belum yakin</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="f-keluhan">Keluhan <span class="req" aria-hidden="true">*</span></label>
+              <textarea
+                id="f-keluhan"
+                name="keluhan"
+                rows="4"
+                placeholder="Jelaskan gejala mobil singkat, misalnya: pagi hari starter cuma bunyi cetek dan lampu dashboard redup"
+                required
+              ></textarea>
+              <p id="err-keluhan" class="field-error" role="alert" hidden></p>
+            </div>
+
+            <fieldset class="field-group">
+              <legend>Rencana datang</legend>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="f-hari">Hari</label>
+                  <select id="f-hari" name="hari">
+                    <option value="Senin">Senin</option>
+                    <option value="Selasa">Selasa</option>
+                    <option value="Rabu">Rabu</option>
+                    <option value="Kamis">Kamis</option>
+                    <option value="Jumat">Jumat</option>
+                    <option value="Sabtu">Sabtu</option>
+                    <option value="Minggu (konfirmasi via WA)">Minggu (konfirmasi via WA)</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="f-jam">Jam perkiraan</label>
+                  <select id="f-jam" name="jam">
+                    <option value="09.00-11.00 WIB">09.00-11.00 WIB</option>
+                    <option value="11.00-13.00 WIB">11.00-13.00 WIB</option>
+                    <option value="13.00-15.00 WIB">13.00-15.00 WIB</option>
+                    <option value="15.00-17.00 WIB">15.00-17.00 WIB</option>
+                    <option value="jam konfirmasi via WA">Konfirmasi via WA</option>
+                  </select>
+                </div>
+              </div>
+              <p id="sunday-note" class="inline-note" hidden>
+                Jam buka hari Minggu belum terkonfirmasi. Mohon tunggu balasan WhatsApp sebelum datang ke bengkel.
+              </p>
+            </fieldset>
+
+            <div class="spk-footer">
+              <p class="spk-hint">Kolom bertanda bintang (*) wajib diisi. Data hanya dipakai untuk menyusun pesan WhatsApp di perangkatmu.</p>
+              <button type="submit" class="btn btn-wa btn-submit">Kirim keluhan via WA</button>
+            </div>
+          </form>
+
+          <div id="spk-feedback" class="spk-feedback" role="status" aria-live="polite" hidden>
+            <p class="feedback-title">Draft pesan WhatsApp siap dikirim.</p>
+            <p id="feedback-text" class="feedback-text"></p>
+            <a
+              id="feedback-link"
+              class="btn btn-outline-dark"
+              href="https://wa.me/6281213919517"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Buka ulang di WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>BENGKEL JAYA MOTOR KELISTRIKAN</strong>
+        <p>Jl. Jati Padang Baru Blok H, Jati Padang, Ps. Minggu, Jakarta Selatan 12540</p>
+        <p><a href="tel:+6281213919517">0812-1391-9517</a> | Senin-Sabtu 09.00-17.00 WIB | Minggu: konfirmasi via WA</p>
+      </div>
+      <div class="footer-credit">
+        <p>Website demo oleh Webzeta. Data bengkel dari Google Maps, harga estimasi pihak ketiga.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile sticky bottom bar -->
+  <nav class="mobile-bar" aria-label="Aksi cepat mobile">
+    <a
+      class="mobile-bar-btn mobile-bar-wa"
+      href="https://wa.me/6281213919517?text=Halo%20Bengkel%20Jaya%20Motor%2C%20saya%20ingin%20tanya%20perbaikan%20kelistrikan%20mobil."
+      target="_blank"
+      rel="noopener noreferrer"
+    >Chat WA</a>
+    <a
+      class="mobile-bar-btn mobile-bar-maps"
+      href="https://maps.app.goo.gl/gQC5ik4JfnYUq2Y97"
+      target="_blank"
+      rel="noopener noreferrer"
+    >Rute</a>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
